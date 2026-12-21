@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>معلم دهان وبويه بجدة | 0549141360</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700;900&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Cairo',sans-serif}
+body{background:#f8f9fc;color:#1a1a2e;overflow-x:hidden}img{width:100%;display:block}
+:root{--main:#0f2043;--gold:#ffb800;--green:#25d366}
+header{position:fixed;top:0;width:100%;z-index:1000;background:rgba(15,32,67,.97);padding:13px 16px;display:flex;justify-content:space-between;align-items:center}
+.logo{color:#fff;font-size:19px;font-weight:900}.logo i,.logo span{color:var(--gold)}
+.top-call{background:var(--gold);color:#000;text-decoration:none;padding:8px 14px;border-radius:30px;font-weight:900;font-size:14px}
+.hero{min-height:92vh;background:linear-gradient(rgba(15,32,67,.82),rgba(15,32,67,.5)),url('https://r2.aicliche.com/generated/painter-exterior-us_0001.png') center/cover;display:flex;align-items:center;justify-content:center;text-align:center;color:#fff;padding:110px 18px 60px}
+.badge{background:rgba(255,184,0,.2);color:var(--gold);border:1px solid var(--gold);padding:6px 16px;border-radius:30px;font-weight:700;font-size:14px}
+.hero h1{font-size:36px;font-weight:900;line-height:1.4;margin:18px 0}.hero h1 span{color:var(--gold)}
+.hero p{font-size:17px;line-height:1.9;margin-bottom:25px}
+.btn{display:flex;justify-content:center;align-items:center;gap:10px;width:100%;max-width:340px;margin:10px auto;padding:16px;border-radius:50px;text-decoration:none;font-weight:900;font-size:18px}
+.btn-wa{background:var(--green);color:#fff}.btn-call{background:var(--gold);color:#000}
+.stats{display:grid;grid-template-columns:repeat(2,1fr);gap:18px;margin-top:38px}.stats b{font-size:30px;color:var(--gold);display:block}
+.section{padding:55px 16px;text-align:center;max-width:1200px;margin:auto}
+.tag{color:#e69c00;font-weight:900}.section h2{font-size:29px;font-weight:900;color:var(--main);margin:6px 0}
+.line{width:75px;height:4px;background:var(--gold);margin:14px auto 30px;border-radius:10px}
+.grid{display:grid;grid-template-columns:1fr;gap:20px}
+.card,.article{background:#fff;border-radius:20px;overflow:hidden;box-shadow:0 8px 28px rgba(0,0,0,.08);text-align:right}
+.card img,.article img{height:250px;object-fit:cover}
+.body{padding:20px}.body h3{font-size:20px;color:var(--main);margin-bottom:9px}.body p{color:#666;line-height:1.9;font-size:15px}
+.meta{color:#e69c00;font-weight:700;font-size:13px;margin-bottom:8px}
+.read{display:inline-block;margin-top:14px;color:var(--main);font-weight:900;text-decoration:none}
+.gallery{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}.gallery img{height:185px;object-fit:cover;border-radius:16px}
+.content{background:#fff;border-radius:20px;padding:24px 20px;text-align:right;margin-bottom:20px;box-shadow:0 8px 28px rgba(0,0,0,.06)}
+.content h3{color:var(--main);margin-bottom:12px}.content p,.content li{color:#555;line-height:2}.content ul{padding-right:20px}
+.colors{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}.color{height:95px;border-radius:16px;display:flex;align-items:end;justify-content:center;padding:10px;color:#fff;font-weight:900;text-shadow:0 1px 5px #000}
+.why{background:var(--main);max-width:none;color:#fff}.why h2{color:#fff}
+.feat{background:rgba(255,255,255,.08);padding:26px 16px;border-radius:18px}.feat i{font-size:38px;color:var(--gold);margin-bottom:12px}
+.faq{text-align:right;background:#fff;border-radius:16px;padding:19px;margin-bottom:13px}.faq h3{color:var(--main)}.faq p{color:#666;line-height:1.9}
+.areas span{display:inline-block;background:#fff;border:2px solid #eee;padding:8px 16px;border-radius:30px;margin:5px;font-weight:700;font-size:14px}
+.cta{background:linear-gradient(135deg,var(--gold),#ff8a00);padding:55px 18px;text-align:center}.cta h2{font-size:30px;font-weight:900}.phone{font-size:36px;font-weight:900;direction:ltr;margin:14px}
+footer{background:#08142b;color:#ccc;text-align:center;padding:28px 18px 115px;line-height:2}
+.floating{position:fixed;bottom:20px;left:16px;z-index:9999;display:flex;flex-direction:column;gap:13px}
+.float-btn{width:62px;height:62px;border-radius:50%;display:flex;align-items:center;justify-content:center;color:#fff;font-size:30px;text-decoration:none;position:relative;box-shadow:0 8px 25px rgba(0,0,0,.35);animation:bounce 2s infinite}
+.float-wa{background:#25d366}.float-call{background:#0f2043;border:3px solid var(--gold);font-size:24px;animation-delay:.4s}
+.float-btn::before{content:'';position:absolute;inset:0;border-radius:50%;background:inherit;opacity:.45;animation:pulse 1.8s infinite;z-index:-1}
+@keyframes pulse{100%{transform:scale(1.65);opacity:0}}@keyframes bounce{50%{transform:translateY(-7px)}}
+@media(min-width:768px){.hero h1{font-size:54px}.grid{grid-template-columns:repeat(3,1fr)}.gallery{grid-template-columns:repeat(3,1fr)}.gallery img{height:260px}.stats{grid-template-columns:repeat(4,1fr)}.btn{display:inline-flex;width:auto;padding:16px 36px;margin:6px}.colors{grid-template-columns:repeat(6,1fr)}}
+</style>
+</head>
+<body>
+
+<header>
+<div class="logo"><i class="fa-solid fa-paint-roller"></i> معلم دهان <span>جدة</span></div>
+<a class="top-call" href="tel:+966549141360">📞 0549141360</a>
+</header>
+
+<!-- واحد بيدهن حايط بيت من بره -->
+<section class="hero">
+<div>
+<div class="badge">⭐ معاينة مجانية في جدة</div>
+<h1>معلم دهان وبويه<br>وديكور في <span>جدة</span></h1>
+<p>بندهن بيوت وشقق وفلل من جوه وبره، دهانات وديكور وورق حائط بخامات جوتن والجزيرة</p>
+<a class="btn btn-wa" href="https://wa.me/966549141360?text=السلام عليكم، محتاج معلم دهان بجدة"><i class="fa-brands fa-whatsapp"></i> اطلب واتساب</a>
+<a class="btn btn-call" href="tel:+966549141360"><i class="fa-solid fa-phone"></i> اتصل الآن</a>
+<div class="stats"><div><b>+10</b>سنين خبرة</div><div><b>+850</b>بيت اتدهن</div><div><b>24/7</b>خدمة متواصلة</div><div><b>100%</b>ضمان الجودة</div></div>
+</div>
+</section>
+
+<section class="section">
+<div class="tag">✦ خدماتنا ✦</div><h2>بنعمل ايه؟</h2><div class="line"></div>
+<div class="grid">
+
+<div class="card">
+<img src="https://images.pexels.com/photos/7218001/pexels-photo-7218001.jpeg?auto=compress&cs=tinysrgb&w=900" alt="واحد بيدهن حايط بيت بالرول">
+<div class="body"><h3>🎨 دهان حيطان داخلي</h3><p>واحد بيدهن حايط الشقة والفيلا بالرول، غرف وصالات بألوان عصرية وتشطيب ناعم.</p></div>
+</div>
+
+<div class="card">
+<img src="https://r2.aicliche.com/generated/painter-exterior-us_0001.png" alt="معلم بيدهن حايط بيت من بره">
+<div class="body"><h3>🏠 دهان بيت من بره</h3><p>دهان واجهات بيوت وفلل وعماير من بره، مقاوم للشمس والمطر والرطوبة.</p></div>
+</div>
+
+<div class="card">
+<img src="https://r2.aicliche.com/generated/painter-canada-exterior_0001.png" alt="معلم بويه بيدهن واجهة بيت بالرول الطويل">
+<div class="body"><h3>✨ دهان واجهات بالرول الطويل</h3><p>دهان واجهة كاملة بالرول الطويل والسلم، شغل نظيف وسريع.</p></div>
+</div>
+
+<div class="card">
+<img src="https://webtixstudio.com/wp-content/uploads/2026/11/media-generation-webtix-article-12-painter-feat-0-c165fc66-383d-44c0-b3f5-08d1e9a6ce3b.webp" alt="واحد بيدهن حايط بيت اصفر">
+<div class="body"><h3>🖼️ تجديد دهان بيت قديم</h3><p>بنجدد دهان البيت القديم، معالجة تقشير وشروخ وبعدين دهان جديد.</p></div>
+</div>
+
+<div class="card">
+<img src="https://cdn.prod.website-files.com/640eed1748be6066d20fc0ed/64126effb93ece363923ed04_pexels-photo-7218002.jpeg" alt="معلم بيدهن اسفل حايط البيت">
+<div class="body"><h3>🖌️ دهان وتشطيب دقيق</h3><p>دهان أسفل الحايط والزوايا والأركان بالفرشة والرول الصغير بدون ما نوسخ الأرض.</p></div>
+</div>
+
+<div class="card">
+<img src="https://oheya-arrangement.com/wp-content/uploads/2023/09/pexels-lisa-fotios-18369835-1024x785.jpg" alt="واحد بيدهن حايط جوه البيت">
+<div class="body"><h3>🔧 ترميم ودهان من جديد</h3><p>علاج رطوبة وشروخ، معجون وصنفرة، وبعدين دهان الحيطة من جديد.</p></div>
+</div>
+
+</div>
+</section>
+
+<section class="section" style="background:#fff;max-width:none">
+<div style="max-width:1200px;margin:auto">
+<div class="tag">✦ ألوان 2026 ✦</div><h2>أحدث ألوان دهان البيوت</h2><div class="line"></div>
+<div class="colors">
+<div class="color" style="background:#d8cfc0">بيج</div><div class="color" style="background:#8a9a8b">زيتوني</div>
+<div class="color" style="background:#c9a89a">كشمير</div><div class="color" style="background:#7d8fa3">رمادي</div>
+<div class="color" style="background:#e8e3d9;color:#333;text-shadow:none">أوف وايت</div><div class="color" style="background:#5b4a3f">بني</div>
+</div></div>
+</section>
+
+<section class="section">
+<div class="tag">✦ شغلنا ✦</div><h2>صورنا واحنا بن دهن بيوت</h2><div class="line"></div>
+<div class="gallery">
+<img src="https://r2.aicliche.com/generated/painter-exterior-us_0001.png" alt="دهان حايط بيت بره">
+<img src="https://images.pexels.com/photos/7218001/pexels-photo-7218001.jpeg?auto=compress&cs=tinysrgb&w=900" alt="دهان حايط جوه">
+<img src="https://r2.aicliche.com/generated/painter-canada-exterior_0001.png" alt="دهان واجهة بيت">
+<img src="https://webtixstudio.com/wp-content/uploads/2026/11/media-generation-webtix-article-12-painter-feat-0-c165fc66-383d-44c0-b3f5-08d1e9a6ce3b.webp" alt="دهان بيت قديم">
+<img src="https://cdn.prod.website-files.com/640eed1748be6066d20fc0ed/64126effb93ece363923ed04_pexels-photo-7218002.jpeg" alt="دهان اسفل الحيطة">
+<img src="https://oheya-arrangement.com/wp-content/uploads/2023/09/pexels-lisa-fotios-18369835-1024x785.jpg" alt="دهان حايط داخلي">
+</div>
+</section>
+
+<section class="section" style="background:#fff;max-width:none">
+<div style="max-width:1200px;margin:auto">
+<div class="tag">✦ مقالات ✦</div><h2>مقالات عن دهان البيوت</h2><div class="line"></div>
+<div class="grid">
+<article class="article"><img src="https://images.pexels.com/photos/7218001/pexels-photo-7218001.jpeg?auto=compress&cs=tinysrgb&w=900"><div class="body"><div class="meta">دهان داخلي</div><h3>إزاي تختار لون حايط الصالة؟</h3><p>الألوان الفاتحة بتوسع البيت، وحيطة واحدة غامقة بتدي شكل فخم.</p><a class="read" href="https://wa.me/966549141360">اسألنا ←</a></div></article>
+<article class="article"><img src="https://r2.aicliche.com/generated/painter-exterior-us_0001.png"><div class="body"><div class="meta">دهان خارجي</div><h3>دهان حايط البيت من بره</h3><p>لازم بويه خارجية مقاومة للشمس والرطوبة في جدة، مع أساس قبل الدهان.</p><a class="read" href="https://wa.me/966549141360">معاينة مجانية ←</a></div></article>
+<article class="article"><img src="https://webtixstudio.com/wp-content/uploads/2026/11/media-generation-webtix-article-12-painter-feat-0-c165fc66-383d-44c0-b3f5-08d1e9a6ce3b.webp"><div class="body"><div class="meta">تجديد بيت</div><h3>بيتك قديم؟ جدد دهانه</h3><p>بنعالج التقشير والشروخ ونرجع البيت جديد بدهان نظيف.</p><a class="read" href="https://wa.me/966549141360">جدد بيتك ←</a></div></article>
+<article class="article"><img src="https://r2.aicliche.com/generated/painter-canada-exterior_0001.png"><div class="body"><div class="meta">واجهات</div><h3>أفضل لون لواجهة الفيلا</h3><p>البيج والأوف وايت والرمادي الفاتح أفضل ألوان واجهات في جدة.</p><a class="read" href="https://wa.me/966549141360">شوف الألوان ←</a></div></article>
+<article class="article"><img src="https://oheya-arrangement.com/wp-content/uploads/2023/09/pexels-lisa-fotios-18369835-1024x785.jpg"><div class="body"><div class="meta">غرف نوم</div><h3>لون دهان غرفة النوم</h3><p>الكشمير والبيج والزيتوني الهادي بيدي راحة وهدوء.</p><a class="read" href="https://wa.me/966549141360">شوف العينات ←</a></div></article>
+<article class="article"><img src="https://cdn.prod.website-files.com/640eed1748be6066d20fc0ed/64126effb93ece363923ed04_pexels-photo-7218002.jpeg"><div class="body"><div class="meta">أسعار</div><h3>سعر دهان شقة في جدة</h3><p>حسب المساحة وحالة الحيطان وخامة جوتن أو الجزيرة. المعاينة مجانية.</p><a class="read" href="https://wa.me/966549141360">احسب السعر ←</a></div></article>
+</div></div>
+</section>
+
+<section class="section">
+<div class="tag">✦ دليل ✦</div><h2>خطوات دهان البيت الصح</h2><div class="line"></div>
+<div class="content"><h3>🎨 بنشتغل إزاي؟</h3><ul><li>نغطي الأرض والأثاث</li><li>نعالج الشروخ والرطوبة</li><li>معجون وصنفرة</li><li>أساس وبعدين وجهين بويه بالرول</li><li>ننضف ونسلم البيت</li></ul></div>
+<div class="content"><h3>🏠 جوتن ولا الجزيرة؟</h3><p>الاتنين كويسين، بنرشحلك حسب ميزانيتك وبنشتغل بالخامة الأصلية قدامك.</p></div>
+</section>
+
+<section class="section why">
+<div class="tag">✦ ليه احنا؟ ✦</div><h2>مميزاتنا</h2><div class="line"></div>
+<div class="grid">
+<div class="feat"><i class="fa-solid fa-paint-roller"></i><h3>معلم بويه خبرة</h3><p>+10 سنين دهان بيوت</p></div>
+<div class="feat"><i class="fa-solid fa-tags"></i><h3>سعر واضح</h3><p>معاينة مجانية</p></div>
+<div class="feat"><i class="fa-solid fa-clock"></i><h3>في المعاد</h3><p>تسليم بدون تأخير</p></div>
+<div class="feat"><i class="fa-solid fa-broom"></i><h3>نظافة</h3><p>بننضف بعد الدهان</p></div>
+</div>
+</section>
+
+<section class="section areas">
+<div class="tag">✦ بنخدم ✦</div><h2>جميع أحياء جدة</h2><div class="line"></div>
+<span>السلامة</span><span>الصفا</span><span>الروضة</span><span>الحمدانية</span><span>أبحر</span><span>النزهة</span><span>الجامعة</span><span>الفيحاء</span><span>الزهراء</span><span>البوادي</span>
+</section>
+
+<section class="cta">
+<h2>عاوز تدهن بيتك؟</h2><p style="font-weight:700">كلمنا والمعاينة مجانية</p>
+<div class="phone">0549 141 360</div>
+<a class="btn btn-wa" href="https://wa.me/966549141360"><i class="fa-brands fa-whatsapp"></i> واتساب</a>
+<a class="btn" style="background:#0f2043;color:#fff" href="tel:+966549141360"><i class="fa-solid fa-phone"></i> اتصال</a>
+</section>
+
+<footer>🎨 معلم دهان وبويه بجدة<br>📞 0549141360<br>© 2026</footer>
+
+<div class="floating">
+<a class="float-btn float-call" href="tel:+966549141360"><i class="fa-solid fa-phone"></i></a>
+<a class="float-btn float-wa" href="https://wa.me/966549141360" target="_blank"><i class="fa-brands fa-whatsapp"></i></a>
+</div>
+
+</body>
+</html>
